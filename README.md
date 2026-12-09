@@ -82,7 +82,7 @@ Tests verify Cronbach's alpha against a hand-calculated value and the covariance
 
 ## Licence
 
-No licence has been chosen yet; default copyright applies.
+Released under the [MIT License](LICENSE).
 
 ## AI-assisted development
 
